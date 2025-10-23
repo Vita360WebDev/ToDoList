@@ -1,0 +1,148 @@
+body {
+  background: #EEAECA;
+  background: radial-gradient(circle, rgba(238, 174, 202, 1) 0%, rgba(148, 187, 233, 1) 100%);
+  margin: 0;
+  font-family: 'Courier New', Courier, monospace;
+}
+
+.container {
+  text-align: center;
+}
+
+/* Container for the duck and heading */
+head {
+  display: flex;
+  justify-content: center;   /* centers horizontally */
+  align-items: center;       /* centers vertically */
+  margin-top: 50px;          /* pushes it down a bit from top */
+}
+
+h1 {
+  font-size: 70px;
+  color: #d45e55;
+  margin: 0;
+}
+
+/* Style the image */
+.duck {
+  width: 200px;
+  height: 200px;
+  margin-right: 20px; /* space between duck and heading */
+  animation: bounce 2s ease-in-out infinite;
+}
+
+/* Keyframes for bounce animation */
+@keyframes bounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px) rotate(-5deg);
+  }
+}
+
+@media (max-width: 600px) {
+  head {
+    flex-direction: column;  /* stack duck above heading */
+  }
+}
+
+#taskInput {
+  width: 350px;
+  height: 35px;
+  font-size:18px;
+  border-radius: 5px;
+  border: 2px solid #3170de;
+  border-radius: 10px;
+  outline:none;
+  transition: all 0.3s ease;       /* smooth animation */
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1); /* subtle shadow */
+  background-color: #fff;   
+  font-size: 16px;
+  padding: 5px;
+  margin: 57px;
+  background-color: #fcf9fa;
+}
+
+#taskInput:hover {
+  border-color: #4a90e2;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+/* Focus effect when typing */
+#taskInput:focus {
+  border-color: #ff6f61;
+  box-shadow: 0 0 8px rgba(255,111,97,0.7); /* glowy effect */
+}
+
+#addBtn {
+  height:37px;
+  border-radius: 5px;
+  border: none;
+  background-color: #3170de;
+  color: white;
+  font-size: 16px;
+  padding: 5px 15px;
+  cursor: pointer;
+}          
+
+/* Task list container */
+#taskList {
+  list-style: none;          /* remove bullet points */
+  padding: 0;
+  margin: 0px auto;
+  max-width: 400px;          /* keeps list centered */
+}
+
+/* Each task item */
+#taskList li {
+    /* soft white glassy background */
+             /* gentle pink border */
+                    /* smooth corners */
+  padding: 15px 10px;
+  text-align: left;
+  font-size: 42px;                       /* larger, readable text */
+  font-family: 'Poppins', sans-serif;
+  color: #ff6f61;    /* modern rounded font */
+                            /* easy-to-read gray */
+  
+}
+
+/* Hover animation */
+
+
+/* Optional: completed tasks look faded */
+
+.task-checkbox {
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  border: 2px solid #7394ce;
+  border-radius: 6px;
+  cursor: pointer;
+  position: relative;
+  transition: all 0.25s ease;
+  margin-right: 10px;
+  vertical-align: middle;
+}
+
+/* Hover effect */
+.task-checkbox:hover {
+  border-color: #3170de;
+  box-shadow: 0 0 5px #3170de;
+}
+
+/* Checked state */
+
+
+/* Checkmark icon using ::after */
+.task-checkbox:checked::after {
+  content: "✔";
+  color: tomato;
+  font-size: 34px;
+  position: absolute;
+  top: -23px;
+  left: 0px;
+}
+
+/* Completed task text */
